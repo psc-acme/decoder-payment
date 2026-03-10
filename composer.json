@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/decoder-payment",
+    "description": "Package decoder-payment for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\DecoderPayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "doctrine/orm": "^3.0",
+        "symfony/serializer": "^7.0",
+        "doctrine/dbal": "^4.0",
+        "symfony/lock": "^7.0",
+        "aws/aws-sdk-php": "^3.332",
+        "ramsey/uuid": "^4.0"
+    },
+    "require-dev": {
+        "infection/infection": "^0.27",
+        "phpstan/phpstan-symfony": "^1.0",
+        "phpunit/phpunit": "^10.5"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
